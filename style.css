@@ -1,0 +1,72 @@
+#whole {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-color: #F5D862;
+    height: 100vh;
+    position: relative;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#whole button{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 19px 20px;
+    font-size: 1rem;
+    transform: translateX(-5px);
+}
+
+#whole .box {
+    background-color: chocolate;
+    padding: 80px 30px !important;
+    border-radius: 5px;
+    text-align: center;
+    align-items: center;
+}
+
+#whole input {
+    padding: 20px 50px;
+    font-size: 13px;
+    border: none;
+    margin-bottom: 20px;
+
+}
+
+#whole input::placeholder {
+    font-size: 20px;
+    color: black;
+}
+
+#second{
+    background-color: #39add4;
+    height: 100vh;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+#second button{
+    padding: 5px 15px;
+    font-size: 30px;
+    background-color: #F5D862;
+    border: none;
+}
+
+#second .contains{
+    display: flex;
+}
+
+#second input{
+    border: 0;
+    padding: 15px 10px;
+    text-align: center;
+}
+
+#second input:focus{
+    border: 0;
+    outline: none;
+}
+
